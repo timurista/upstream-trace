@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "traceID": "abc123",
+      "spans": [
+        {"traceID": "abc123", "spanID": "1", "operationName": "GET /home", "references": [], "startTime": 1700000000000000, "duration": 50000, "tags": [{"key": "error", "type": "bool", "value": true}], "processID": "p1"},
+        {"traceID": "abc123", "spanID": "2", "operationName": "GetUser", "references": [{"refType": "CHILD_OF", "traceID": "abc123", "spanID": "1"}], "startTime": 1700000000001000, "duration": 40000, "tags": [{"key": "otel.status_code", "type": "string", "value": "ERROR"}], "processID": "p2"},
+        {"traceID": "abc123", "spanID": "3", "operationName": "SELECT users", "references": [{"refType": "FOLLOWS_FROM", "traceID": "abc123", "spanID": "2"}], "startTime": 1700000000002000, "duration": 30000, "tags": [{"key": "error", "type": "string", "value": "true"}], "processID": "p3"}
+      ],
+      "processes": {
+        "p1": {"serviceName": "frontend", "tags": []},
+        "p2": {"serviceName": "api", "tags": []},
+        "p3": {"serviceName": "db", "tags": []}
+      }
+    }
+  ]
+}

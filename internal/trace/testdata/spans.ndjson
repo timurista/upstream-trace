@@ -1,0 +1,5 @@
+# comments and blank lines are skipped
+
+{"trace_id": "abc123", "span_id": "1", "service": "frontend", "operation": "GET /home", "start": "2023-11-14T22:13:20Z", "duration_ms": 50, "status": "error"}
+{"traceId": "abc123", "spanId": "2", "parentId": "1", "service": "api", "name": "GetUser", "start": 1700000000001000, "duration_us": 40000, "error": "true"}
+{"trace_id": "abc123", "span_id": "3", "parent_span_id": "2", "service": "db", "operation": "SELECT users", "timestamp": "2023-11-14T22:13:20.002Z", "duration": "30ms", "error": true}

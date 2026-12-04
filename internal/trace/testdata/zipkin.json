@@ -1,0 +1,5 @@
+[
+  {"traceId": "abc123", "id": "1", "name": "get /home", "timestamp": 1700000000000000, "duration": 50000, "localEndpoint": {"serviceName": "frontend"}, "tags": {"error": "upstream failed"}},
+  {"traceId": "abc123", "id": "2", "parentId": "1", "name": "getuser", "timestamp": 1700000000001000, "duration": 40000, "localEndpoint": {"serviceName": "api"}, "tags": {"error": ""}},
+  {"traceId": "abc123", "id": "3", "parentId": "2", "name": "select users", "timestamp": 1700000000002000, "duration": 30000, "localEndpoint": {"serviceName": "db"}, "tags": {"error": "timeout"}}
+]

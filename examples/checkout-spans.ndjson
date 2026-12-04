@@ -1,0 +1,523 @@
+{"trace_id": "t0000", "span_id": "s00001", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:00Z", "duration_ms": 49.0}
+{"trace_id": "t0000", "span_id": "s00002", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:00.000500Z", "duration_ms": 48.0, "parent_id": "s00001"}
+{"trace_id": "t0000", "span_id": "s00003", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:00.001000Z", "duration_ms": 47.0, "parent_id": "s00002"}
+{"trace_id": "t0000", "span_id": "s00004", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:00.001200Z", "duration_ms": 3.0, "parent_id": "s00003"}
+{"trace_id": "t0000", "span_id": "s00005", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:00.001500Z", "duration_ms": 6.0, "parent_id": "s00004"}
+{"trace_id": "t0000", "span_id": "s00006", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:00.005000Z", "duration_ms": 6.0, "parent_id": "s00003"}
+{"trace_id": "t0000", "span_id": "s00007", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:00.020000Z", "duration_ms": 9.0, "parent_id": "s00003"}
+{"trace_id": "t0000", "span_id": "s00008", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:00.035000Z", "duration_ms": 38.0, "parent_id": "s00003"}
+{"trace_id": "t0000", "span_id": "s00009", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:00.036000Z", "duration_ms": 5.0, "parent_id": "s00008"}
+{"trace_id": "t0001", "span_id": "s00010", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:01Z", "duration_ms": 93.0}
+{"trace_id": "t0001", "span_id": "s00011", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:01.001000Z", "duration_ms": 91.0, "parent_id": "s00010"}
+{"trace_id": "t0001", "span_id": "s00012", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:01.001200Z", "duration_ms": 3.0, "parent_id": "s00011"}
+{"trace_id": "t0001", "span_id": "s00013", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:01.001500Z", "duration_ms": 2.0, "parent_id": "s00012"}
+{"trace_id": "t0001", "span_id": "s00014", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:01.005000Z", "duration_ms": 8.0, "parent_id": "s00011"}
+{"trace_id": "t0001", "span_id": "s00015", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:01.020000Z", "duration_ms": 5.0, "parent_id": "s00011"}
+{"trace_id": "t0001", "span_id": "s00016", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:01.035000Z", "duration_ms": 37.0, "parent_id": "s00011"}
+{"trace_id": "t0001", "span_id": "s00017", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:01.036000Z", "duration_ms": 11.0, "parent_id": "s00016"}
+{"trace_id": "t0002", "span_id": "s00018", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:02Z", "duration_ms": 120.0}
+{"trace_id": "t0002", "span_id": "s00019", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:02.000500Z", "duration_ms": 119.0, "parent_id": "s00018"}
+{"trace_id": "t0002", "span_id": "s00020", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:02.001000Z", "duration_ms": 118.0, "parent_id": "s00019"}
+{"trace_id": "t0002", "span_id": "s00021", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:02.001200Z", "duration_ms": 3.0, "parent_id": "s00020"}
+{"trace_id": "t0002", "span_id": "s00022", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:02.001500Z", "duration_ms": 6.0, "parent_id": "s00021"}
+{"trace_id": "t0002", "span_id": "s00023", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:02.005000Z", "duration_ms": 5.0, "parent_id": "s00020"}
+{"trace_id": "t0002", "span_id": "s00024", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:02.020000Z", "duration_ms": 10.0, "parent_id": "s00020"}
+{"trace_id": "t0002", "span_id": "s00025", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:02.035000Z", "duration_ms": 21.0, "parent_id": "s00020"}
+{"trace_id": "t0002", "span_id": "s00026", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:02.036000Z", "duration_ms": 8.0, "parent_id": "s00025"}
+{"trace_id": "t0003", "span_id": "s00027", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:03Z", "duration_ms": 58.0}
+{"trace_id": "t0003", "span_id": "s00028", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:03.000500Z", "duration_ms": 57.0, "parent_id": "s00027"}
+{"trace_id": "t0003", "span_id": "s00029", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:03.001000Z", "duration_ms": 56.0, "parent_id": "s00028"}
+{"trace_id": "t0003", "span_id": "s00030", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:03.001200Z", "duration_ms": 3.0, "parent_id": "s00029"}
+{"trace_id": "t0003", "span_id": "s00031", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:03.001500Z", "duration_ms": 6.0, "parent_id": "s00030"}
+{"trace_id": "t0003", "span_id": "s00032", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:03.005000Z", "duration_ms": 6.0, "parent_id": "s00029"}
+{"trace_id": "t0003", "span_id": "s00033", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:03.020000Z", "duration_ms": 8.0, "parent_id": "s00029"}
+{"trace_id": "t0003", "span_id": "s00034", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:03.035000Z", "duration_ms": 37.0, "parent_id": "s00029"}
+{"trace_id": "t0003", "span_id": "s00035", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:03.036000Z", "duration_ms": 15.0, "parent_id": "s00034"}
+{"trace_id": "t0004", "span_id": "s00036", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:04Z", "duration_ms": 87.0}
+{"trace_id": "t0004", "span_id": "s00037", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:04.000500Z", "duration_ms": 86.0, "parent_id": "s00036"}
+{"trace_id": "t0004", "span_id": "s00038", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:04.001000Z", "duration_ms": 85.0, "parent_id": "s00037"}
+{"trace_id": "t0004", "span_id": "s00039", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:04.001200Z", "duration_ms": 3.0, "parent_id": "s00038"}
+{"trace_id": "t0004", "span_id": "s00040", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:04.001500Z", "duration_ms": 2.0, "parent_id": "s00039"}
+{"trace_id": "t0004", "span_id": "s00041", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:04.005000Z", "duration_ms": 13.0, "parent_id": "s00038"}
+{"trace_id": "t0004", "span_id": "s00042", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:04.020000Z", "duration_ms": 5.0, "parent_id": "s00038"}
+{"trace_id": "t0004", "span_id": "s00043", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:04.035000Z", "duration_ms": 38.0, "parent_id": "s00038"}
+{"trace_id": "t0004", "span_id": "s00044", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:04.036000Z", "duration_ms": 5.0, "parent_id": "s00043"}
+{"trace_id": "t0005", "span_id": "s00045", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:05Z", "duration_ms": 80.0}
+{"trace_id": "t0005", "span_id": "s00046", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:05.000500Z", "duration_ms": 79.0, "parent_id": "s00045"}
+{"trace_id": "t0005", "span_id": "s00047", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:05.001000Z", "duration_ms": 78.0, "parent_id": "s00046"}
+{"trace_id": "t0005", "span_id": "s00048", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:05.001200Z", "duration_ms": 3.0, "parent_id": "s00047"}
+{"trace_id": "t0005", "span_id": "s00049", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:05.001500Z", "duration_ms": 5.0, "parent_id": "s00048"}
+{"trace_id": "t0005", "span_id": "s00050", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:05.005000Z", "duration_ms": 14.0, "parent_id": "s00047"}
+{"trace_id": "t0005", "span_id": "s00051", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:05.020000Z", "duration_ms": 11.0, "parent_id": "s00047"}
+{"trace_id": "t0005", "span_id": "s00052", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:05.035000Z", "duration_ms": 31.0, "parent_id": "s00047"}
+{"trace_id": "t0005", "span_id": "s00053", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:05.036000Z", "duration_ms": 9.0, "parent_id": "s00052"}
+{"trace_id": "t0006", "span_id": "s00054", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:06Z", "duration_ms": 50.0}
+{"trace_id": "t0006", "span_id": "s00055", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:06.000500Z", "duration_ms": 49.0, "parent_id": "s00054"}
+{"trace_id": "t0006", "span_id": "s00056", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:06.001000Z", "duration_ms": 48.0, "parent_id": "s00055"}
+{"trace_id": "t0006", "span_id": "s00057", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:06.001200Z", "duration_ms": 3.0, "parent_id": "s00056"}
+{"trace_id": "t0006", "span_id": "s00058", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:06.001500Z", "duration_ms": 6.0, "parent_id": "s00057"}
+{"trace_id": "t0006", "span_id": "s00059", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:06.005000Z", "duration_ms": 9.0, "parent_id": "s00056"}
+{"trace_id": "t0006", "span_id": "s00060", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:06.020000Z", "duration_ms": 12.0, "parent_id": "s00056"}
+{"trace_id": "t0006", "span_id": "s00061", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:06.035000Z", "duration_ms": 35.0, "parent_id": "s00056"}
+{"trace_id": "t0006", "span_id": "s00062", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:06.036000Z", "duration_ms": 10.0, "parent_id": "s00061"}
+{"trace_id": "t0007", "span_id": "s00063", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:07Z", "duration_ms": 55.0}
+{"trace_id": "t0007", "span_id": "s00064", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:07.000500Z", "duration_ms": 54.0, "parent_id": "s00063"}
+{"trace_id": "t0007", "span_id": "s00065", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:07.001000Z", "duration_ms": 53.0, "parent_id": "s00064"}
+{"trace_id": "t0007", "span_id": "s00066", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:07.001200Z", "duration_ms": 3.0, "parent_id": "s00065"}
+{"trace_id": "t0007", "span_id": "s00067", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:07.001500Z", "duration_ms": 6.0, "parent_id": "s00066"}
+{"trace_id": "t0007", "span_id": "s00068", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:07.005000Z", "duration_ms": 11.0, "parent_id": "s00065"}
+{"trace_id": "t0007", "span_id": "s00069", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:07.020000Z", "duration_ms": 6.0, "parent_id": "s00065"}
+{"trace_id": "t0007", "span_id": "s00070", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:07.035000Z", "duration_ms": 44.0, "parent_id": "s00065"}
+{"trace_id": "t0007", "span_id": "s00071", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:07.036000Z", "duration_ms": 10.0, "parent_id": "s00070"}
+{"trace_id": "t0008", "span_id": "s00072", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:08Z", "duration_ms": 49.0, "error": true}
+{"trace_id": "t0008", "span_id": "s00073", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:08.000500Z", "duration_ms": 48.0, "parent_id": "s00072", "error": true}
+{"trace_id": "t0008", "span_id": "s00074", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:08.001000Z", "duration_ms": 47.0, "parent_id": "s00073", "error": true}
+{"trace_id": "t0008", "span_id": "s00075", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:08.001200Z", "duration_ms": 3.0, "parent_id": "s00074"}
+{"trace_id": "t0008", "span_id": "s00076", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:08.001500Z", "duration_ms": 6.0, "parent_id": "s00075"}
+{"trace_id": "t0008", "span_id": "s00077", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:08.005000Z", "duration_ms": 14.0, "parent_id": "s00074"}
+{"trace_id": "t0008", "span_id": "s00078", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:08.020000Z", "duration_ms": 9.0, "parent_id": "s00074", "error": true}
+{"trace_id": "t0009", "span_id": "s00079", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:09Z", "duration_ms": 98.0}
+{"trace_id": "t0009", "span_id": "s00080", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:09.000500Z", "duration_ms": 97.0, "parent_id": "s00079"}
+{"trace_id": "t0009", "span_id": "s00081", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:09.001000Z", "duration_ms": 96.0, "parent_id": "s00080"}
+{"trace_id": "t0009", "span_id": "s00082", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:09.001200Z", "duration_ms": 3.0, "parent_id": "s00081"}
+{"trace_id": "t0009", "span_id": "s00083", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:09.001500Z", "duration_ms": 2.0, "parent_id": "s00082"}
+{"trace_id": "t0009", "span_id": "s00084", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:09.005000Z", "duration_ms": 6.0, "parent_id": "s00081"}
+{"trace_id": "t0009", "span_id": "s00085", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:09.020000Z", "duration_ms": 8.0, "parent_id": "s00081"}
+{"trace_id": "t0009", "span_id": "s00086", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:09.035000Z", "duration_ms": 35.0, "parent_id": "s00081"}
+{"trace_id": "t0009", "span_id": "s00087", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:09.036000Z", "duration_ms": 15.0, "parent_id": "s00086"}
+{"trace_id": "t0010", "span_id": "s00088", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:10Z", "duration_ms": 113.0}
+{"trace_id": "t0010", "span_id": "s00089", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:10.000500Z", "duration_ms": 112.0, "parent_id": "s00088"}
+{"trace_id": "t0010", "span_id": "s00090", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:10.001000Z", "duration_ms": 111.0, "parent_id": "s00089"}
+{"trace_id": "t0010", "span_id": "s00091", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:10.001200Z", "duration_ms": 3.0, "parent_id": "s00090"}
+{"trace_id": "t0010", "span_id": "s00092", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:10.001500Z", "duration_ms": 5.0, "parent_id": "s00091"}
+{"trace_id": "t0010", "span_id": "s00093", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:10.005000Z", "duration_ms": 9.0, "parent_id": "s00090"}
+{"trace_id": "t0010", "span_id": "s00094", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:10.020000Z", "duration_ms": 10.0, "parent_id": "s00090"}
+{"trace_id": "t0010", "span_id": "s00095", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:10.035000Z", "duration_ms": 48.0, "parent_id": "s00090"}
+{"trace_id": "t0010", "span_id": "s00096", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:10.036000Z", "duration_ms": 15.0, "parent_id": "s00095"}
+{"trace_id": "t0011", "span_id": "s00097", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:11Z", "duration_ms": 118.0}
+{"trace_id": "t0011", "span_id": "s00098", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:11.000500Z", "duration_ms": 117.0, "parent_id": "s00097"}
+{"trace_id": "t0011", "span_id": "s00099", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:11.001000Z", "duration_ms": 116.0, "parent_id": "s00098"}
+{"trace_id": "t0011", "span_id": "s00100", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:11.001200Z", "duration_ms": 3.0, "parent_id": "s00099"}
+{"trace_id": "t0011", "span_id": "s00101", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:11.001500Z", "duration_ms": 2.0, "parent_id": "s00100"}
+{"trace_id": "t0011", "span_id": "s00102", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:11.005000Z", "duration_ms": 12.0, "parent_id": "s00099"}
+{"trace_id": "t0011", "span_id": "s00103", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:11.020000Z", "duration_ms": 4.0, "parent_id": "s00099"}
+{"trace_id": "t0011", "span_id": "s00104", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:11.035000Z", "duration_ms": 26.0, "parent_id": "s00099"}
+{"trace_id": "t0011", "span_id": "s00105", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:11.036000Z", "duration_ms": 9.0, "parent_id": "s00104"}
+{"trace_id": "t0012", "span_id": "s00106", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:12Z", "duration_ms": 103.0}
+{"trace_id": "t0012", "span_id": "s00107", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:12.000500Z", "duration_ms": 102.0, "parent_id": "s00106"}
+{"trace_id": "t0012", "span_id": "s00108", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:12.001000Z", "duration_ms": 101.0, "parent_id": "s00107"}
+{"trace_id": "t0012", "span_id": "s00109", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:12.001200Z", "duration_ms": 3.0, "parent_id": "s00108"}
+{"trace_id": "t0012", "span_id": "s00110", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:12.001500Z", "duration_ms": 2.0, "parent_id": "s00109"}
+{"trace_id": "t0012", "span_id": "s00111", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:12.005000Z", "duration_ms": 7.0, "parent_id": "s00108"}
+{"trace_id": "t0012", "span_id": "s00112", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:12.020000Z", "duration_ms": 11.0, "parent_id": "s00108"}
+{"trace_id": "t0012", "span_id": "s00113", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:12.035000Z", "duration_ms": 32.0, "parent_id": "s00108"}
+{"trace_id": "t0012", "span_id": "s00114", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:12.036000Z", "duration_ms": 13.0, "parent_id": "s00113"}
+{"trace_id": "t0013", "span_id": "s00115", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:13Z", "duration_ms": 110.0}
+{"trace_id": "t0013", "span_id": "s00116", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:13.000500Z", "duration_ms": 109.0, "parent_id": "s00115"}
+{"trace_id": "t0013", "span_id": "s00117", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:13.001000Z", "duration_ms": 108.0, "parent_id": "s00116"}
+{"trace_id": "t0013", "span_id": "s00118", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:13.001200Z", "duration_ms": 3.0, "parent_id": "s00117"}
+{"trace_id": "t0013", "span_id": "s00119", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:13.001500Z", "duration_ms": 4.0, "parent_id": "s00118"}
+{"trace_id": "t0013", "span_id": "s00120", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:13.005000Z", "duration_ms": 11.0, "parent_id": "s00117"}
+{"trace_id": "t0013", "span_id": "s00121", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:13.020000Z", "duration_ms": 9.0, "parent_id": "s00117"}
+{"trace_id": "t0013", "span_id": "s00122", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:13.035000Z", "duration_ms": 41.0, "parent_id": "s00117"}
+{"trace_id": "t0013", "span_id": "s00123", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:13.036000Z", "duration_ms": 11.0, "parent_id": "s00122"}
+{"trace_id": "t0014", "span_id": "s00124", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:14Z", "duration_ms": 69.0}
+{"trace_id": "t0014", "span_id": "s00125", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:14.001000Z", "duration_ms": 67.0, "parent_id": "s00124"}
+{"trace_id": "t0014", "span_id": "s00126", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:14.001200Z", "duration_ms": 3.0, "parent_id": "s00125"}
+{"trace_id": "t0014", "span_id": "s00127", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:14.001500Z", "duration_ms": 3.0, "parent_id": "s00126"}
+{"trace_id": "t0014", "span_id": "s00128", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:14.005000Z", "duration_ms": 5.0, "parent_id": "s00125"}
+{"trace_id": "t0014", "span_id": "s00129", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:14.020000Z", "duration_ms": 11.0, "parent_id": "s00125"}
+{"trace_id": "t0014", "span_id": "s00130", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:14.035000Z", "duration_ms": 46.0, "parent_id": "s00125"}
+{"trace_id": "t0014", "span_id": "s00131", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:14.036000Z", "duration_ms": 14.0, "parent_id": "s00130"}
+{"trace_id": "t0015", "span_id": "s00132", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:15Z", "duration_ms": 108.0}
+{"trace_id": "t0015", "span_id": "s00133", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:15.000500Z", "duration_ms": 107.0, "parent_id": "s00132"}
+{"trace_id": "t0015", "span_id": "s00134", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:15.001000Z", "duration_ms": 106.0, "parent_id": "s00133"}
+{"trace_id": "t0015", "span_id": "s00135", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:15.001200Z", "duration_ms": 3.0, "parent_id": "s00134"}
+{"trace_id": "t0015", "span_id": "s00136", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:15.001500Z", "duration_ms": 4.0, "parent_id": "s00135"}
+{"trace_id": "t0015", "span_id": "s00137", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:15.005000Z", "duration_ms": 14.0, "parent_id": "s00134"}
+{"trace_id": "t0015", "span_id": "s00138", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:15.020000Z", "duration_ms": 9.0, "parent_id": "s00134"}
+{"trace_id": "t0015", "span_id": "s00139", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:15.035000Z", "duration_ms": 50.0, "parent_id": "s00134"}
+{"trace_id": "t0015", "span_id": "s00140", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:15.036000Z", "duration_ms": 7.0, "parent_id": "s00139"}
+{"trace_id": "t0016", "span_id": "s00141", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:16Z", "duration_ms": 46.0}
+{"trace_id": "t0016", "span_id": "s00142", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:16.000500Z", "duration_ms": 45.0, "parent_id": "s00141"}
+{"trace_id": "t0016", "span_id": "s00143", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:16.001000Z", "duration_ms": 44.0, "parent_id": "s00142"}
+{"trace_id": "t0016", "span_id": "s00144", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:16.001200Z", "duration_ms": 3.0, "parent_id": "s00143"}
+{"trace_id": "t0016", "span_id": "s00145", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:16.001500Z", "duration_ms": 5.0, "parent_id": "s00144"}
+{"trace_id": "t0016", "span_id": "s00146", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:16.005000Z", "duration_ms": 15.0, "parent_id": "s00143"}
+{"trace_id": "t0016", "span_id": "s00147", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:16.020000Z", "duration_ms": 12.0, "parent_id": "s00143"}
+{"trace_id": "t0016", "span_id": "s00148", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:16.035000Z", "duration_ms": 32.0, "parent_id": "s00143"}
+{"trace_id": "t0016", "span_id": "s00149", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:16.036000Z", "duration_ms": 11.0, "parent_id": "s00148"}
+{"trace_id": "t0017", "span_id": "s00150", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:17Z", "duration_ms": 847.0, "error": true}
+{"trace_id": "t0017", "span_id": "s00151", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:17.000500Z", "duration_ms": 846.0, "parent_id": "s00150", "error": true}
+{"trace_id": "t0017", "span_id": "s00152", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:17.001000Z", "duration_ms": 845.0, "parent_id": "s00151", "error": true}
+{"trace_id": "t0017", "span_id": "s00153", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:17.001200Z", "duration_ms": 3.0, "parent_id": "s00152"}
+{"trace_id": "t0017", "span_id": "s00154", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:17.001500Z", "duration_ms": 3.0, "parent_id": "s00153"}
+{"trace_id": "t0017", "span_id": "s00155", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:17.005000Z", "duration_ms": 6.0, "parent_id": "s00152"}
+{"trace_id": "t0017", "span_id": "s00156", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:17.020000Z", "duration_ms": 7.0, "parent_id": "s00152"}
+{"trace_id": "t0017", "span_id": "s00157", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:17.035000Z", "duration_ms": 834.0, "parent_id": "s00152", "error": true}
+{"trace_id": "t0017", "span_id": "s00158", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:17.036000Z", "duration_ms": 800.0, "parent_id": "s00157", "error": true}
+{"trace_id": "t0018", "span_id": "s00159", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:18Z", "duration_ms": 40.0, "error": true}
+{"trace_id": "t0018", "span_id": "s00160", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:18.000500Z", "duration_ms": 39.0, "parent_id": "s00159", "error": true}
+{"trace_id": "t0018", "span_id": "s00161", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:18.001000Z", "duration_ms": 38.0, "parent_id": "s00160", "error": true}
+{"trace_id": "t0018", "span_id": "s00162", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:18.001200Z", "duration_ms": 3.0, "parent_id": "s00161"}
+{"trace_id": "t0018", "span_id": "s00163", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:18.001500Z", "duration_ms": 6.0, "parent_id": "s00162"}
+{"trace_id": "t0018", "span_id": "s00164", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:18.005000Z", "duration_ms": 7.0, "parent_id": "s00161"}
+{"trace_id": "t0018", "span_id": "s00165", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:18.020000Z", "duration_ms": 12.0, "parent_id": "s00161", "error": true}
+{"trace_id": "t0019", "span_id": "s00166", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:19Z", "duration_ms": 66.0, "error": true}
+{"trace_id": "t0019", "span_id": "s00167", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:19.000500Z", "duration_ms": 65.0, "parent_id": "s00166", "error": true}
+{"trace_id": "t0019", "span_id": "s00168", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:19.001000Z", "duration_ms": 64.0, "parent_id": "s00167", "error": true}
+{"trace_id": "t0019", "span_id": "s00169", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:19.001200Z", "duration_ms": 3.0, "parent_id": "s00168"}
+{"trace_id": "t0019", "span_id": "s00170", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:19.001500Z", "duration_ms": 6.0, "parent_id": "s00169"}
+{"trace_id": "t0019", "span_id": "s00171", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:19.005000Z", "duration_ms": 11.0, "parent_id": "s00168"}
+{"trace_id": "t0019", "span_id": "s00172", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:19.020000Z", "duration_ms": 6.0, "parent_id": "s00168", "error": true}
+{"trace_id": "t0020", "span_id": "s00173", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:20Z", "duration_ms": 100.0}
+{"trace_id": "t0020", "span_id": "s00174", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:20.000500Z", "duration_ms": 99.0, "parent_id": "s00173"}
+{"trace_id": "t0020", "span_id": "s00175", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:20.001000Z", "duration_ms": 98.0, "parent_id": "s00174"}
+{"trace_id": "t0020", "span_id": "s00176", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:20.001200Z", "duration_ms": 3.0, "parent_id": "s00175"}
+{"trace_id": "t0020", "span_id": "s00177", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:20.001500Z", "duration_ms": 2.0, "parent_id": "s00176"}
+{"trace_id": "t0020", "span_id": "s00178", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:20.005000Z", "duration_ms": 6.0, "parent_id": "s00175"}
+{"trace_id": "t0020", "span_id": "s00179", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:20.020000Z", "duration_ms": 11.0, "parent_id": "s00175"}
+{"trace_id": "t0020", "span_id": "s00180", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:20.035000Z", "duration_ms": 34.0, "parent_id": "s00175"}
+{"trace_id": "t0020", "span_id": "s00181", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:20.036000Z", "duration_ms": 12.0, "parent_id": "s00180"}
+{"trace_id": "t0021", "span_id": "s00182", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:21Z", "duration_ms": 883.0, "error": true}
+{"trace_id": "t0021", "span_id": "s00183", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:21.000500Z", "duration_ms": 882.0, "parent_id": "s00182", "error": true}
+{"trace_id": "t0021", "span_id": "s00184", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:21.001000Z", "duration_ms": 881.0, "parent_id": "s00183", "error": true}
+{"trace_id": "t0021", "span_id": "s00185", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:21.001200Z", "duration_ms": 3.0, "parent_id": "s00184"}
+{"trace_id": "t0021", "span_id": "s00186", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:21.001500Z", "duration_ms": 4.0, "parent_id": "s00185"}
+{"trace_id": "t0021", "span_id": "s00187", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:21.005000Z", "duration_ms": 12.0, "parent_id": "s00184"}
+{"trace_id": "t0021", "span_id": "s00188", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:21.020000Z", "duration_ms": 6.0, "parent_id": "s00184"}
+{"trace_id": "t0021", "span_id": "s00189", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:21.035000Z", "duration_ms": 836.0, "parent_id": "s00184", "error": true}
+{"trace_id": "t0021", "span_id": "s00190", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:21.036000Z", "duration_ms": 800.0, "parent_id": "s00189", "error": true}
+{"trace_id": "t0022", "span_id": "s00191", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:22Z", "duration_ms": 58.0}
+{"trace_id": "t0022", "span_id": "s00192", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:22.000500Z", "duration_ms": 57.0, "parent_id": "s00191"}
+{"trace_id": "t0022", "span_id": "s00193", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:22.001000Z", "duration_ms": 56.0, "parent_id": "s00192"}
+{"trace_id": "t0022", "span_id": "s00194", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:22.001200Z", "duration_ms": 3.0, "parent_id": "s00193"}
+{"trace_id": "t0022", "span_id": "s00195", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:22.001500Z", "duration_ms": 6.0, "parent_id": "s00194"}
+{"trace_id": "t0022", "span_id": "s00196", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:22.005000Z", "duration_ms": 5.0, "parent_id": "s00193"}
+{"trace_id": "t0022", "span_id": "s00197", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:22.020000Z", "duration_ms": 12.0, "parent_id": "s00193"}
+{"trace_id": "t0022", "span_id": "s00198", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:22.035000Z", "duration_ms": 29.0, "parent_id": "s00193"}
+{"trace_id": "t0022", "span_id": "s00199", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:22.036000Z", "duration_ms": 15.0, "parent_id": "s00198"}
+{"trace_id": "t0023", "span_id": "s00200", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:23Z", "duration_ms": 86.0}
+{"trace_id": "t0023", "span_id": "s00201", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:23.000500Z", "duration_ms": 85.0, "parent_id": "s00200"}
+{"trace_id": "t0023", "span_id": "s00202", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:23.001000Z", "duration_ms": 84.0, "parent_id": "s00201"}
+{"trace_id": "t0023", "span_id": "s00203", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:23.001200Z", "duration_ms": 3.0, "parent_id": "s00202"}
+{"trace_id": "t0023", "span_id": "s00204", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:23.001500Z", "duration_ms": 3.0, "parent_id": "s00203"}
+{"trace_id": "t0023", "span_id": "s00205", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:23.005000Z", "duration_ms": 10.0, "parent_id": "s00202"}
+{"trace_id": "t0023", "span_id": "s00206", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:23.020000Z", "duration_ms": 7.0, "parent_id": "s00202"}
+{"trace_id": "t0023", "span_id": "s00207", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:23.035000Z", "duration_ms": 37.0, "parent_id": "s00202"}
+{"trace_id": "t0023", "span_id": "s00208", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:23.036000Z", "duration_ms": 13.0, "parent_id": "s00207"}
+{"trace_id": "t0024", "span_id": "s00209", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:24Z", "duration_ms": 64.0}
+{"trace_id": "t0024", "span_id": "s00210", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:24.000500Z", "duration_ms": 63.0, "parent_id": "s00209"}
+{"trace_id": "t0024", "span_id": "s00211", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:24.001000Z", "duration_ms": 62.0, "parent_id": "s00210"}
+{"trace_id": "t0024", "span_id": "s00212", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:24.001200Z", "duration_ms": 3.0, "parent_id": "s00211"}
+{"trace_id": "t0024", "span_id": "s00213", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:24.001500Z", "duration_ms": 3.0, "parent_id": "s00212"}
+{"trace_id": "t0024", "span_id": "s00214", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:24.005000Z", "duration_ms": 11.0, "parent_id": "s00211"}
+{"trace_id": "t0024", "span_id": "s00215", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:24.020000Z", "duration_ms": 7.0, "parent_id": "s00211"}
+{"trace_id": "t0024", "span_id": "s00216", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:24.035000Z", "duration_ms": 26.0, "parent_id": "s00211"}
+{"trace_id": "t0024", "span_id": "s00217", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:24.036000Z", "duration_ms": 13.0, "parent_id": "s00216"}
+{"trace_id": "t0025", "span_id": "s00218", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:25Z", "duration_ms": 75.0}
+{"trace_id": "t0025", "span_id": "s00219", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:25.000500Z", "duration_ms": 74.0, "parent_id": "s00218"}
+{"trace_id": "t0025", "span_id": "s00220", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:25.001000Z", "duration_ms": 73.0, "parent_id": "s00219"}
+{"trace_id": "t0025", "span_id": "s00221", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:25.001200Z", "duration_ms": 3.0, "parent_id": "s00220"}
+{"trace_id": "t0025", "span_id": "s00222", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:25.001500Z", "duration_ms": 5.0, "parent_id": "s00221"}
+{"trace_id": "t0025", "span_id": "s00223", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:25.005000Z", "duration_ms": 9.0, "parent_id": "s00220"}
+{"trace_id": "t0025", "span_id": "s00224", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:25.020000Z", "duration_ms": 7.0, "parent_id": "s00220"}
+{"trace_id": "t0025", "span_id": "s00225", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:25.035000Z", "duration_ms": 42.0, "parent_id": "s00220"}
+{"trace_id": "t0025", "span_id": "s00226", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:25.036000Z", "duration_ms": 14.0, "parent_id": "s00225"}
+{"trace_id": "t0026", "span_id": "s00227", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:26Z", "duration_ms": 84.0}
+{"trace_id": "t0026", "span_id": "s00228", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:26.001000Z", "duration_ms": 82.0, "parent_id": "s00227"}
+{"trace_id": "t0026", "span_id": "s00229", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:26.001200Z", "duration_ms": 3.0, "parent_id": "s00228"}
+{"trace_id": "t0026", "span_id": "s00230", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:26.001500Z", "duration_ms": 4.0, "parent_id": "s00229"}
+{"trace_id": "t0026", "span_id": "s00231", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:26.005000Z", "duration_ms": 6.0, "parent_id": "s00228"}
+{"trace_id": "t0026", "span_id": "s00232", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:26.020000Z", "duration_ms": 7.0, "parent_id": "s00228"}
+{"trace_id": "t0026", "span_id": "s00233", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:26.035000Z", "duration_ms": 23.0, "parent_id": "s00228"}
+{"trace_id": "t0026", "span_id": "s00234", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:26.036000Z", "duration_ms": 8.0, "parent_id": "s00233"}
+{"trace_id": "t0027", "span_id": "s00235", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:27Z", "duration_ms": 118.0}
+{"trace_id": "t0027", "span_id": "s00236", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:27.000500Z", "duration_ms": 117.0, "parent_id": "s00235"}
+{"trace_id": "t0027", "span_id": "s00237", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:27.001000Z", "duration_ms": 116.0, "parent_id": "s00236"}
+{"trace_id": "t0027", "span_id": "s00238", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:27.001200Z", "duration_ms": 3.0, "parent_id": "s00237"}
+{"trace_id": "t0027", "span_id": "s00239", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:27.001500Z", "duration_ms": 2.0, "parent_id": "s00238"}
+{"trace_id": "t0027", "span_id": "s00240", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:27.005000Z", "duration_ms": 12.0, "parent_id": "s00237"}
+{"trace_id": "t0027", "span_id": "s00241", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:27.020000Z", "duration_ms": 9.0, "parent_id": "s00237"}
+{"trace_id": "t0027", "span_id": "s00242", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:27.035000Z", "duration_ms": 45.0, "parent_id": "s00237"}
+{"trace_id": "t0027", "span_id": "s00243", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:27.036000Z", "duration_ms": 15.0, "parent_id": "s00242"}
+{"trace_id": "t0028", "span_id": "s00244", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:28Z", "duration_ms": 65.0}
+{"trace_id": "t0028", "span_id": "s00245", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:28.000500Z", "duration_ms": 64.0, "parent_id": "s00244"}
+{"trace_id": "t0028", "span_id": "s00246", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:28.001000Z", "duration_ms": 63.0, "parent_id": "s00245"}
+{"trace_id": "t0028", "span_id": "s00247", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:28.001200Z", "duration_ms": 3.0, "parent_id": "s00246"}
+{"trace_id": "t0028", "span_id": "s00248", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:28.001500Z", "duration_ms": 5.0, "parent_id": "s00247"}
+{"trace_id": "t0028", "span_id": "s00249", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:28.005000Z", "duration_ms": 7.0, "parent_id": "s00246"}
+{"trace_id": "t0028", "span_id": "s00250", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:28.020000Z", "duration_ms": 10.0, "parent_id": "s00246"}
+{"trace_id": "t0028", "span_id": "s00251", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:28.035000Z", "duration_ms": 45.0, "parent_id": "s00246"}
+{"trace_id": "t0028", "span_id": "s00252", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:28.036000Z", "duration_ms": 15.0, "parent_id": "s00251"}
+{"trace_id": "t0029", "span_id": "s00253", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:29Z", "duration_ms": 90.0}
+{"trace_id": "t0029", "span_id": "s00254", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:29.000500Z", "duration_ms": 89.0, "parent_id": "s00253"}
+{"trace_id": "t0029", "span_id": "s00255", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:29.001000Z", "duration_ms": 88.0, "parent_id": "s00254"}
+{"trace_id": "t0029", "span_id": "s00256", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:29.001200Z", "duration_ms": 3.0, "parent_id": "s00255"}
+{"trace_id": "t0029", "span_id": "s00257", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:29.001500Z", "duration_ms": 5.0, "parent_id": "s00256"}
+{"trace_id": "t0029", "span_id": "s00258", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:29.005000Z", "duration_ms": 11.0, "parent_id": "s00255"}
+{"trace_id": "t0029", "span_id": "s00259", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:29.020000Z", "duration_ms": 5.0, "parent_id": "s00255"}
+{"trace_id": "t0029", "span_id": "s00260", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:29.035000Z", "duration_ms": 43.0, "parent_id": "s00255"}
+{"trace_id": "t0029", "span_id": "s00261", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:29.036000Z", "duration_ms": 7.0, "parent_id": "s00260"}
+{"trace_id": "t0030", "span_id": "s00262", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:30Z", "duration_ms": 99.0}
+{"trace_id": "t0030", "span_id": "s00263", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:30.000500Z", "duration_ms": 98.0, "parent_id": "s00262"}
+{"trace_id": "t0030", "span_id": "s00264", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:30.001000Z", "duration_ms": 97.0, "parent_id": "s00263"}
+{"trace_id": "t0030", "span_id": "s00265", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:30.001200Z", "duration_ms": 3.0, "parent_id": "s00264"}
+{"trace_id": "t0030", "span_id": "s00266", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:30.001500Z", "duration_ms": 3.0, "parent_id": "s00265"}
+{"trace_id": "t0030", "span_id": "s00267", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:30.005000Z", "duration_ms": 14.0, "parent_id": "s00264"}
+{"trace_id": "t0030", "span_id": "s00268", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:30.020000Z", "duration_ms": 11.0, "parent_id": "s00264"}
+{"trace_id": "t0030", "span_id": "s00269", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:30.035000Z", "duration_ms": 41.0, "parent_id": "s00264"}
+{"trace_id": "t0030", "span_id": "s00270", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:30.036000Z", "duration_ms": 10.0, "parent_id": "s00269"}
+{"trace_id": "t0031", "span_id": "s00271", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:31Z", "duration_ms": 53.0, "error": true}
+{"trace_id": "t0031", "span_id": "s00272", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:31.000500Z", "duration_ms": 52.0, "parent_id": "s00271", "error": true}
+{"trace_id": "t0031", "span_id": "s00273", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:31.001000Z", "duration_ms": 51.0, "parent_id": "s00272", "error": true}
+{"trace_id": "t0031", "span_id": "s00274", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:31.001200Z", "duration_ms": 3.0, "parent_id": "s00273"}
+{"trace_id": "t0031", "span_id": "s00275", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:31.001500Z", "duration_ms": 6.0, "parent_id": "s00274"}
+{"trace_id": "t0031", "span_id": "s00276", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:31.005000Z", "duration_ms": 7.0, "parent_id": "s00273"}
+{"trace_id": "t0031", "span_id": "s00277", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:31.020000Z", "duration_ms": 10.0, "parent_id": "s00273", "error": true}
+{"trace_id": "t0032", "span_id": "s00278", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:32Z", "duration_ms": 43.0}
+{"trace_id": "t0032", "span_id": "s00279", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:32.001000Z", "duration_ms": 41.0, "parent_id": "s00278"}
+{"trace_id": "t0032", "span_id": "s00280", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:32.001200Z", "duration_ms": 3.0, "parent_id": "s00279"}
+{"trace_id": "t0032", "span_id": "s00281", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:32.001500Z", "duration_ms": 4.0, "parent_id": "s00280"}
+{"trace_id": "t0032", "span_id": "s00282", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:32.005000Z", "duration_ms": 8.0, "parent_id": "s00279"}
+{"trace_id": "t0032", "span_id": "s00283", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:32.020000Z", "duration_ms": 8.0, "parent_id": "s00279"}
+{"trace_id": "t0032", "span_id": "s00284", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:32.035000Z", "duration_ms": 36.0, "parent_id": "s00279"}
+{"trace_id": "t0032", "span_id": "s00285", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:32.036000Z", "duration_ms": 8.0, "parent_id": "s00284"}
+{"trace_id": "t0033", "span_id": "s00286", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:33Z", "duration_ms": 56.0}
+{"trace_id": "t0033", "span_id": "s00287", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:33.000500Z", "duration_ms": 55.0, "parent_id": "s00286"}
+{"trace_id": "t0033", "span_id": "s00288", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:33.001000Z", "duration_ms": 54.0, "parent_id": "s00287"}
+{"trace_id": "t0033", "span_id": "s00289", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:33.001200Z", "duration_ms": 3.0, "parent_id": "s00288"}
+{"trace_id": "t0033", "span_id": "s00290", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:33.001500Z", "duration_ms": 2.0, "parent_id": "s00289"}
+{"trace_id": "t0033", "span_id": "s00291", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:33.005000Z", "duration_ms": 10.0, "parent_id": "s00288"}
+{"trace_id": "t0033", "span_id": "s00292", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:33.020000Z", "duration_ms": 11.0, "parent_id": "s00288"}
+{"trace_id": "t0033", "span_id": "s00293", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:33.035000Z", "duration_ms": 41.0, "parent_id": "s00288"}
+{"trace_id": "t0033", "span_id": "s00294", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:33.036000Z", "duration_ms": 14.0, "parent_id": "s00293"}
+{"trace_id": "t0034", "span_id": "s00295", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:34Z", "duration_ms": 104.0}
+{"trace_id": "t0034", "span_id": "s00296", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:34.000500Z", "duration_ms": 103.0, "parent_id": "s00295"}
+{"trace_id": "t0034", "span_id": "s00297", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:34.001000Z", "duration_ms": 102.0, "parent_id": "s00296"}
+{"trace_id": "t0034", "span_id": "s00298", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:34.001200Z", "duration_ms": 3.0, "parent_id": "s00297"}
+{"trace_id": "t0034", "span_id": "s00299", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:34.001500Z", "duration_ms": 3.0, "parent_id": "s00298"}
+{"trace_id": "t0034", "span_id": "s00300", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:34.005000Z", "duration_ms": 13.0, "parent_id": "s00297"}
+{"trace_id": "t0034", "span_id": "s00301", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:34.020000Z", "duration_ms": 6.0, "parent_id": "s00297"}
+{"trace_id": "t0034", "span_id": "s00302", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:34.035000Z", "duration_ms": 36.0, "parent_id": "s00297"}
+{"trace_id": "t0034", "span_id": "s00303", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:34.036000Z", "duration_ms": 13.0, "parent_id": "s00302"}
+{"trace_id": "t0035", "span_id": "s00304", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:35Z", "duration_ms": 40.0}
+{"trace_id": "t0035", "span_id": "s00305", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:35.000500Z", "duration_ms": 39.0, "parent_id": "s00304"}
+{"trace_id": "t0035", "span_id": "s00306", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:35.001000Z", "duration_ms": 38.0, "parent_id": "s00305"}
+{"trace_id": "t0035", "span_id": "s00307", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:35.001200Z", "duration_ms": 3.0, "parent_id": "s00306"}
+{"trace_id": "t0035", "span_id": "s00308", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:35.001500Z", "duration_ms": 3.0, "parent_id": "s00307"}
+{"trace_id": "t0035", "span_id": "s00309", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:35.005000Z", "duration_ms": 7.0, "parent_id": "s00306"}
+{"trace_id": "t0035", "span_id": "s00310", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:35.020000Z", "duration_ms": 6.0, "parent_id": "s00306"}
+{"trace_id": "t0035", "span_id": "s00311", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:35.035000Z", "duration_ms": 35.0, "parent_id": "s00306"}
+{"trace_id": "t0035", "span_id": "s00312", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:35.036000Z", "duration_ms": 14.0, "parent_id": "s00311"}
+{"trace_id": "t0036", "span_id": "s00313", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:36Z", "duration_ms": 106.0}
+{"trace_id": "t0036", "span_id": "s00314", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:36.000500Z", "duration_ms": 105.0, "parent_id": "s00313"}
+{"trace_id": "t0036", "span_id": "s00315", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:36.001000Z", "duration_ms": 104.0, "parent_id": "s00314"}
+{"trace_id": "t0036", "span_id": "s00316", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:36.001200Z", "duration_ms": 3.0, "parent_id": "s00315"}
+{"trace_id": "t0036", "span_id": "s00317", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:36.001500Z", "duration_ms": 6.0, "parent_id": "s00316"}
+{"trace_id": "t0036", "span_id": "s00318", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:36.005000Z", "duration_ms": 13.0, "parent_id": "s00315"}
+{"trace_id": "t0036", "span_id": "s00319", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:36.020000Z", "duration_ms": 11.0, "parent_id": "s00315"}
+{"trace_id": "t0036", "span_id": "s00320", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:36.035000Z", "duration_ms": 45.0, "parent_id": "s00315"}
+{"trace_id": "t0036", "span_id": "s00321", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:36.036000Z", "duration_ms": 6.0, "parent_id": "s00320"}
+{"trace_id": "t0037", "span_id": "s00322", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:37Z", "duration_ms": 845.0, "error": true}
+{"trace_id": "t0037", "span_id": "s00323", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:37.000500Z", "duration_ms": 844.0, "parent_id": "s00322", "error": true}
+{"trace_id": "t0037", "span_id": "s00324", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:37.001000Z", "duration_ms": 843.0, "parent_id": "s00323", "error": true}
+{"trace_id": "t0037", "span_id": "s00325", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:37.001200Z", "duration_ms": 3.0, "parent_id": "s00324"}
+{"trace_id": "t0037", "span_id": "s00326", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:37.001500Z", "duration_ms": 2.0, "parent_id": "s00325"}
+{"trace_id": "t0037", "span_id": "s00327", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:37.005000Z", "duration_ms": 13.0, "parent_id": "s00324"}
+{"trace_id": "t0037", "span_id": "s00328", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:37.020000Z", "duration_ms": 11.0, "parent_id": "s00324"}
+{"trace_id": "t0037", "span_id": "s00329", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:37.035000Z", "duration_ms": 837.0, "parent_id": "s00324", "error": true}
+{"trace_id": "t0037", "span_id": "s00330", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:37.036000Z", "duration_ms": 800.0, "parent_id": "s00329", "error": true}
+{"trace_id": "t0038", "span_id": "s00331", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:38Z", "duration_ms": 81.0}
+{"trace_id": "t0038", "span_id": "s00332", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:38.000500Z", "duration_ms": 80.0, "parent_id": "s00331"}
+{"trace_id": "t0038", "span_id": "s00333", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:38.001000Z", "duration_ms": 79.0, "parent_id": "s00332"}
+{"trace_id": "t0038", "span_id": "s00334", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:38.001200Z", "duration_ms": 3.0, "parent_id": "s00333"}
+{"trace_id": "t0038", "span_id": "s00335", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:38.001500Z", "duration_ms": 6.0, "parent_id": "s00334"}
+{"trace_id": "t0038", "span_id": "s00336", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:38.005000Z", "duration_ms": 13.0, "parent_id": "s00333"}
+{"trace_id": "t0038", "span_id": "s00337", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:38.020000Z", "duration_ms": 12.0, "parent_id": "s00333"}
+{"trace_id": "t0038", "span_id": "s00338", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:38.035000Z", "duration_ms": 26.0, "parent_id": "s00333"}
+{"trace_id": "t0038", "span_id": "s00339", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:38.036000Z", "duration_ms": 9.0, "parent_id": "s00338"}
+{"trace_id": "t0039", "span_id": "s00340", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:39Z", "duration_ms": 71.0}
+{"trace_id": "t0039", "span_id": "s00341", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:39.000500Z", "duration_ms": 70.0, "parent_id": "s00340"}
+{"trace_id": "t0039", "span_id": "s00342", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:39.001000Z", "duration_ms": 69.0, "parent_id": "s00341"}
+{"trace_id": "t0039", "span_id": "s00343", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:39.001200Z", "duration_ms": 3.0, "parent_id": "s00342"}
+{"trace_id": "t0039", "span_id": "s00344", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:39.001500Z", "duration_ms": 6.0, "parent_id": "s00343"}
+{"trace_id": "t0039", "span_id": "s00345", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:39.005000Z", "duration_ms": 9.0, "parent_id": "s00342"}
+{"trace_id": "t0039", "span_id": "s00346", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:39.020000Z", "duration_ms": 12.0, "parent_id": "s00342"}
+{"trace_id": "t0039", "span_id": "s00347", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:39.035000Z", "duration_ms": 48.0, "parent_id": "s00342"}
+{"trace_id": "t0039", "span_id": "s00348", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:39.036000Z", "duration_ms": 8.0, "parent_id": "s00347"}
+{"trace_id": "t0040", "span_id": "s00349", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:40Z", "duration_ms": 96.0}
+{"trace_id": "t0040", "span_id": "s00350", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:40.000500Z", "duration_ms": 95.0, "parent_id": "s00349"}
+{"trace_id": "t0040", "span_id": "s00351", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:40.001000Z", "duration_ms": 94.0, "parent_id": "s00350"}
+{"trace_id": "t0040", "span_id": "s00352", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:40.001200Z", "duration_ms": 3.0, "parent_id": "s00351"}
+{"trace_id": "t0040", "span_id": "s00353", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:40.001500Z", "duration_ms": 4.0, "parent_id": "s00352"}
+{"trace_id": "t0040", "span_id": "s00354", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:40.005000Z", "duration_ms": 6.0, "parent_id": "s00351"}
+{"trace_id": "t0040", "span_id": "s00355", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:40.020000Z", "duration_ms": 7.0, "parent_id": "s00351"}
+{"trace_id": "t0040", "span_id": "s00356", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:40.035000Z", "duration_ms": 33.0, "parent_id": "s00351"}
+{"trace_id": "t0040", "span_id": "s00357", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:40.036000Z", "duration_ms": 6.0, "parent_id": "s00356"}
+{"trace_id": "t0041", "span_id": "s00358", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:41Z", "duration_ms": 59.0}
+{"trace_id": "t0041", "span_id": "s00359", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:41.000500Z", "duration_ms": 58.0, "parent_id": "s00358"}
+{"trace_id": "t0041", "span_id": "s00360", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:41.001000Z", "duration_ms": 57.0, "parent_id": "s00359"}
+{"trace_id": "t0041", "span_id": "s00361", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:41.001200Z", "duration_ms": 3.0, "parent_id": "s00360"}
+{"trace_id": "t0041", "span_id": "s00362", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:41.001500Z", "duration_ms": 4.0, "parent_id": "s00361"}
+{"trace_id": "t0041", "span_id": "s00363", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:41.005000Z", "duration_ms": 7.0, "parent_id": "s00360"}
+{"trace_id": "t0041", "span_id": "s00364", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:41.020000Z", "duration_ms": 8.0, "parent_id": "s00360"}
+{"trace_id": "t0041", "span_id": "s00365", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:41.035000Z", "duration_ms": 48.0, "parent_id": "s00360"}
+{"trace_id": "t0041", "span_id": "s00366", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:41.036000Z", "duration_ms": 7.0, "parent_id": "s00365"}
+{"trace_id": "t0042", "span_id": "s00367", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:42Z", "duration_ms": 90.0}
+{"trace_id": "t0042", "span_id": "s00368", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:42.001000Z", "duration_ms": 88.0, "parent_id": "s00367"}
+{"trace_id": "t0042", "span_id": "s00369", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:42.001200Z", "duration_ms": 3.0, "parent_id": "s00368"}
+{"trace_id": "t0042", "span_id": "s00370", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:42.001500Z", "duration_ms": 5.0, "parent_id": "s00369"}
+{"trace_id": "t0042", "span_id": "s00371", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:42.005000Z", "duration_ms": 7.0, "parent_id": "s00368"}
+{"trace_id": "t0042", "span_id": "s00372", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:42.020000Z", "duration_ms": 7.0, "parent_id": "s00368"}
+{"trace_id": "t0042", "span_id": "s00373", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:42.035000Z", "duration_ms": 25.0, "parent_id": "s00368"}
+{"trace_id": "t0042", "span_id": "s00374", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:42.036000Z", "duration_ms": 11.0, "parent_id": "s00373"}
+{"trace_id": "t0043", "span_id": "s00375", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:43Z", "duration_ms": 85.0}
+{"trace_id": "t0043", "span_id": "s00376", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:43.001000Z", "duration_ms": 83.0, "parent_id": "s00375"}
+{"trace_id": "t0043", "span_id": "s00377", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:43.001200Z", "duration_ms": 3.0, "parent_id": "s00376"}
+{"trace_id": "t0043", "span_id": "s00378", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:43.001500Z", "duration_ms": 4.0, "parent_id": "s00377"}
+{"trace_id": "t0043", "span_id": "s00379", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:43.005000Z", "duration_ms": 6.0, "parent_id": "s00376"}
+{"trace_id": "t0043", "span_id": "s00380", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:43.020000Z", "duration_ms": 9.0, "parent_id": "s00376"}
+{"trace_id": "t0043", "span_id": "s00381", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:43.035000Z", "duration_ms": 20.0, "parent_id": "s00376"}
+{"trace_id": "t0043", "span_id": "s00382", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:43.036000Z", "duration_ms": 10.0, "parent_id": "s00381"}
+{"trace_id": "t0044", "span_id": "s00383", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:44Z", "duration_ms": 82.0, "error": true}
+{"trace_id": "t0044", "span_id": "s00384", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:44.000500Z", "duration_ms": 81.0, "parent_id": "s00383", "error": true}
+{"trace_id": "t0044", "span_id": "s00385", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:44.001000Z", "duration_ms": 80.0, "parent_id": "s00384", "error": true}
+{"trace_id": "t0044", "span_id": "s00386", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:44.001200Z", "duration_ms": 3.0, "parent_id": "s00385"}
+{"trace_id": "t0044", "span_id": "s00387", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:44.001500Z", "duration_ms": 6.0, "parent_id": "s00386"}
+{"trace_id": "t0044", "span_id": "s00388", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:44.005000Z", "duration_ms": 14.0, "parent_id": "s00385"}
+{"trace_id": "t0044", "span_id": "s00389", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:44.020000Z", "duration_ms": 8.0, "parent_id": "s00385", "error": true}
+{"trace_id": "t0045", "span_id": "s00390", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:45Z", "duration_ms": 869.0, "error": true}
+{"trace_id": "t0045", "span_id": "s00391", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:45.000500Z", "duration_ms": 868.0, "parent_id": "s00390", "error": true}
+{"trace_id": "t0045", "span_id": "s00392", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:45.001000Z", "duration_ms": 867.0, "parent_id": "s00391", "error": true}
+{"trace_id": "t0045", "span_id": "s00393", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:45.001200Z", "duration_ms": 3.0, "parent_id": "s00392"}
+{"trace_id": "t0045", "span_id": "s00394", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:45.001500Z", "duration_ms": 2.0, "parent_id": "s00393"}
+{"trace_id": "t0045", "span_id": "s00395", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:45.005000Z", "duration_ms": 6.0, "parent_id": "s00392"}
+{"trace_id": "t0045", "span_id": "s00396", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:45.020000Z", "duration_ms": 8.0, "parent_id": "s00392"}
+{"trace_id": "t0045", "span_id": "s00397", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:45.035000Z", "duration_ms": 828.0, "parent_id": "s00392", "error": true}
+{"trace_id": "t0045", "span_id": "s00398", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:45.036000Z", "duration_ms": 800.0, "parent_id": "s00397", "error": true}
+{"trace_id": "t0046", "span_id": "s00399", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:46Z", "duration_ms": 56.0}
+{"trace_id": "t0046", "span_id": "s00400", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:46.000500Z", "duration_ms": 55.0, "parent_id": "s00399"}
+{"trace_id": "t0046", "span_id": "s00401", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:46.001000Z", "duration_ms": 54.0, "parent_id": "s00400"}
+{"trace_id": "t0046", "span_id": "s00402", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:46.001200Z", "duration_ms": 3.0, "parent_id": "s00401"}
+{"trace_id": "t0046", "span_id": "s00403", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:46.001500Z", "duration_ms": 5.0, "parent_id": "s00402"}
+{"trace_id": "t0046", "span_id": "s00404", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:46.005000Z", "duration_ms": 15.0, "parent_id": "s00401"}
+{"trace_id": "t0046", "span_id": "s00405", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:46.020000Z", "duration_ms": 8.0, "parent_id": "s00401"}
+{"trace_id": "t0046", "span_id": "s00406", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:46.035000Z", "duration_ms": 32.0, "parent_id": "s00401"}
+{"trace_id": "t0046", "span_id": "s00407", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:46.036000Z", "duration_ms": 7.0, "parent_id": "s00406"}
+{"trace_id": "t0047", "span_id": "s00408", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:47Z", "duration_ms": 81.0}
+{"trace_id": "t0047", "span_id": "s00409", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:47.000500Z", "duration_ms": 80.0, "parent_id": "s00408"}
+{"trace_id": "t0047", "span_id": "s00410", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:47.001000Z", "duration_ms": 79.0, "parent_id": "s00409"}
+{"trace_id": "t0047", "span_id": "s00411", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:47.001200Z", "duration_ms": 3.0, "parent_id": "s00410"}
+{"trace_id": "t0047", "span_id": "s00412", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:47.001500Z", "duration_ms": 2.0, "parent_id": "s00411"}
+{"trace_id": "t0047", "span_id": "s00413", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:47.005000Z", "duration_ms": 9.0, "parent_id": "s00410"}
+{"trace_id": "t0047", "span_id": "s00414", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:47.020000Z", "duration_ms": 4.0, "parent_id": "s00410"}
+{"trace_id": "t0047", "span_id": "s00415", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:47.035000Z", "duration_ms": 45.0, "parent_id": "s00410"}
+{"trace_id": "t0047", "span_id": "s00416", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:47.036000Z", "duration_ms": 7.0, "parent_id": "s00415"}
+{"trace_id": "t0048", "span_id": "s00417", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:48Z", "duration_ms": 851.0, "error": true}
+{"trace_id": "t0048", "span_id": "s00418", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:48.000500Z", "duration_ms": 850.0, "parent_id": "s00417", "error": true}
+{"trace_id": "t0048", "span_id": "s00419", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:48.001000Z", "duration_ms": 849.0, "parent_id": "s00418", "error": true}
+{"trace_id": "t0048", "span_id": "s00420", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:48.001200Z", "duration_ms": 3.0, "parent_id": "s00419"}
+{"trace_id": "t0048", "span_id": "s00421", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:48.001500Z", "duration_ms": 4.0, "parent_id": "s00420"}
+{"trace_id": "t0048", "span_id": "s00422", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:48.005000Z", "duration_ms": 6.0, "parent_id": "s00419"}
+{"trace_id": "t0048", "span_id": "s00423", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:48.020000Z", "duration_ms": 7.0, "parent_id": "s00419"}
+{"trace_id": "t0048", "span_id": "s00424", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:48.035000Z", "duration_ms": 822.0, "parent_id": "s00419", "error": true}
+{"trace_id": "t0048", "span_id": "s00425", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:48.036000Z", "duration_ms": 800.0, "parent_id": "s00424", "error": true}
+{"trace_id": "t0049", "span_id": "s00426", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:49Z", "duration_ms": 110.0, "error": true}
+{"trace_id": "t0049", "span_id": "s00427", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:49.000500Z", "duration_ms": 109.0, "parent_id": "s00426", "error": true}
+{"trace_id": "t0049", "span_id": "s00428", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:49.001000Z", "duration_ms": 108.0, "parent_id": "s00427", "error": true}
+{"trace_id": "t0049", "span_id": "s00429", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:49.001200Z", "duration_ms": 3.0, "parent_id": "s00428"}
+{"trace_id": "t0049", "span_id": "s00430", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:49.001500Z", "duration_ms": 5.0, "parent_id": "s00429"}
+{"trace_id": "t0049", "span_id": "s00431", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:49.005000Z", "duration_ms": 9.0, "parent_id": "s00428"}
+{"trace_id": "t0049", "span_id": "s00432", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:49.020000Z", "duration_ms": 6.0, "parent_id": "s00428", "error": true}
+{"trace_id": "t0050", "span_id": "s00433", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:50Z", "duration_ms": 60.0}
+{"trace_id": "t0050", "span_id": "s00434", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:50.000500Z", "duration_ms": 59.0, "parent_id": "s00433"}
+{"trace_id": "t0050", "span_id": "s00435", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:50.001000Z", "duration_ms": 58.0, "parent_id": "s00434"}
+{"trace_id": "t0050", "span_id": "s00436", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:50.001200Z", "duration_ms": 3.0, "parent_id": "s00435"}
+{"trace_id": "t0050", "span_id": "s00437", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:50.001500Z", "duration_ms": 4.0, "parent_id": "s00436"}
+{"trace_id": "t0050", "span_id": "s00438", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:50.005000Z", "duration_ms": 5.0, "parent_id": "s00435"}
+{"trace_id": "t0050", "span_id": "s00439", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:50.020000Z", "duration_ms": 6.0, "parent_id": "s00435"}
+{"trace_id": "t0050", "span_id": "s00440", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:50.035000Z", "duration_ms": 26.0, "parent_id": "s00435"}
+{"trace_id": "t0050", "span_id": "s00441", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:50.036000Z", "duration_ms": 9.0, "parent_id": "s00440"}
+{"trace_id": "t0051", "span_id": "s00442", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:51Z", "duration_ms": 97.0}
+{"trace_id": "t0051", "span_id": "s00443", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:51.000500Z", "duration_ms": 96.0, "parent_id": "s00442"}
+{"trace_id": "t0051", "span_id": "s00444", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:51.001000Z", "duration_ms": 95.0, "parent_id": "s00443"}
+{"trace_id": "t0051", "span_id": "s00445", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:51.001200Z", "duration_ms": 3.0, "parent_id": "s00444"}
+{"trace_id": "t0051", "span_id": "s00446", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:51.001500Z", "duration_ms": 6.0, "parent_id": "s00445"}
+{"trace_id": "t0051", "span_id": "s00447", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:51.005000Z", "duration_ms": 15.0, "parent_id": "s00444"}
+{"trace_id": "t0051", "span_id": "s00448", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:51.020000Z", "duration_ms": 6.0, "parent_id": "s00444"}
+{"trace_id": "t0051", "span_id": "s00449", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:51.035000Z", "duration_ms": 28.0, "parent_id": "s00444"}
+{"trace_id": "t0051", "span_id": "s00450", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:51.036000Z", "duration_ms": 10.0, "parent_id": "s00449"}
+{"trace_id": "t0052", "span_id": "s00451", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:52Z", "duration_ms": 42.0, "error": true}
+{"trace_id": "t0052", "span_id": "s00452", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:52.000500Z", "duration_ms": 41.0, "parent_id": "s00451", "error": true}
+{"trace_id": "t0052", "span_id": "s00453", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:52.001000Z", "duration_ms": 40.0, "parent_id": "s00452", "error": true}
+{"trace_id": "t0052", "span_id": "s00454", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:52.001200Z", "duration_ms": 3.0, "parent_id": "s00453"}
+{"trace_id": "t0052", "span_id": "s00455", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:52.001500Z", "duration_ms": 6.0, "parent_id": "s00454"}
+{"trace_id": "t0052", "span_id": "s00456", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:52.005000Z", "duration_ms": 13.0, "parent_id": "s00453"}
+{"trace_id": "t0052", "span_id": "s00457", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:52.020000Z", "duration_ms": 7.0, "parent_id": "s00453", "error": true}
+{"trace_id": "t0053", "span_id": "s00458", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:53Z", "duration_ms": 95.0}
+{"trace_id": "t0053", "span_id": "s00459", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:53.000500Z", "duration_ms": 94.0, "parent_id": "s00458"}
+{"trace_id": "t0053", "span_id": "s00460", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:53.001000Z", "duration_ms": 93.0, "parent_id": "s00459"}
+{"trace_id": "t0053", "span_id": "s00461", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:53.001200Z", "duration_ms": 3.0, "parent_id": "s00460"}
+{"trace_id": "t0053", "span_id": "s00462", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:53.001500Z", "duration_ms": 5.0, "parent_id": "s00461"}
+{"trace_id": "t0053", "span_id": "s00463", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:53.005000Z", "duration_ms": 13.0, "parent_id": "s00460"}
+{"trace_id": "t0053", "span_id": "s00464", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:53.020000Z", "duration_ms": 10.0, "parent_id": "s00460"}
+{"trace_id": "t0053", "span_id": "s00465", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:53.035000Z", "duration_ms": 36.0, "parent_id": "s00460"}
+{"trace_id": "t0053", "span_id": "s00466", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:53.036000Z", "duration_ms": 9.0, "parent_id": "s00465"}
+{"trace_id": "t0054", "span_id": "s00467", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:54Z", "duration_ms": 57.0}
+{"trace_id": "t0054", "span_id": "s00468", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:54.000500Z", "duration_ms": 56.0, "parent_id": "s00467"}
+{"trace_id": "t0054", "span_id": "s00469", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:54.001000Z", "duration_ms": 55.0, "parent_id": "s00468"}
+{"trace_id": "t0054", "span_id": "s00470", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:54.001200Z", "duration_ms": 3.0, "parent_id": "s00469"}
+{"trace_id": "t0054", "span_id": "s00471", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:54.001500Z", "duration_ms": 5.0, "parent_id": "s00470"}
+{"trace_id": "t0054", "span_id": "s00472", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:54.005000Z", "duration_ms": 10.0, "parent_id": "s00469"}
+{"trace_id": "t0054", "span_id": "s00473", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:54.020000Z", "duration_ms": 4.0, "parent_id": "s00469"}
+{"trace_id": "t0054", "span_id": "s00474", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:54.035000Z", "duration_ms": 46.0, "parent_id": "s00469"}
+{"trace_id": "t0054", "span_id": "s00475", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:54.036000Z", "duration_ms": 7.0, "parent_id": "s00474"}
+{"trace_id": "t0055", "span_id": "s00476", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:55Z", "duration_ms": 95.0}
+{"trace_id": "t0055", "span_id": "s00477", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:55.000500Z", "duration_ms": 94.0, "parent_id": "s00476"}
+{"trace_id": "t0055", "span_id": "s00478", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:55.001000Z", "duration_ms": 93.0, "parent_id": "s00477"}
+{"trace_id": "t0055", "span_id": "s00479", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:55.001200Z", "duration_ms": 3.0, "parent_id": "s00478"}
+{"trace_id": "t0055", "span_id": "s00480", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:55.001500Z", "duration_ms": 3.0, "parent_id": "s00479"}
+{"trace_id": "t0055", "span_id": "s00481", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:55.005000Z", "duration_ms": 5.0, "parent_id": "s00478"}
+{"trace_id": "t0055", "span_id": "s00482", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:55.020000Z", "duration_ms": 5.0, "parent_id": "s00478"}
+{"trace_id": "t0055", "span_id": "s00483", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:55.035000Z", "duration_ms": 41.0, "parent_id": "s00478"}
+{"trace_id": "t0055", "span_id": "s00484", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:55.036000Z", "duration_ms": 11.0, "parent_id": "s00483"}
+{"trace_id": "t0056", "span_id": "s00485", "service": "mobile-api", "operation": "POST /v2/orders", "start": "2026-01-15T09:00:56Z", "duration_ms": 71.0}
+{"trace_id": "t0056", "span_id": "s00486", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:56.000500Z", "duration_ms": 70.0, "parent_id": "s00485"}
+{"trace_id": "t0056", "span_id": "s00487", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:56.001000Z", "duration_ms": 69.0, "parent_id": "s00486"}
+{"trace_id": "t0056", "span_id": "s00488", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:56.001200Z", "duration_ms": 3.0, "parent_id": "s00487"}
+{"trace_id": "t0056", "span_id": "s00489", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:56.001500Z", "duration_ms": 4.0, "parent_id": "s00488"}
+{"trace_id": "t0056", "span_id": "s00490", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:56.005000Z", "duration_ms": 5.0, "parent_id": "s00487"}
+{"trace_id": "t0056", "span_id": "s00491", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:56.020000Z", "duration_ms": 11.0, "parent_id": "s00487"}
+{"trace_id": "t0056", "span_id": "s00492", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:56.035000Z", "duration_ms": 25.0, "parent_id": "s00487"}
+{"trace_id": "t0056", "span_id": "s00493", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:56.036000Z", "duration_ms": 7.0, "parent_id": "s00492"}
+{"trace_id": "t0057", "span_id": "s00494", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:57Z", "duration_ms": 882.0, "error": true}
+{"trace_id": "t0057", "span_id": "s00495", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:57.000500Z", "duration_ms": 881.0, "parent_id": "s00494", "error": true}
+{"trace_id": "t0057", "span_id": "s00496", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:57.001000Z", "duration_ms": 880.0, "parent_id": "s00495", "error": true}
+{"trace_id": "t0057", "span_id": "s00497", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:57.001200Z", "duration_ms": 3.0, "parent_id": "s00496"}
+{"trace_id": "t0057", "span_id": "s00498", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:57.001500Z", "duration_ms": 6.0, "parent_id": "s00497"}
+{"trace_id": "t0057", "span_id": "s00499", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:57.005000Z", "duration_ms": 10.0, "parent_id": "s00496"}
+{"trace_id": "t0057", "span_id": "s00500", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:57.020000Z", "duration_ms": 7.0, "parent_id": "s00496"}
+{"trace_id": "t0057", "span_id": "s00501", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:57.035000Z", "duration_ms": 821.0, "parent_id": "s00496", "error": true}
+{"trace_id": "t0057", "span_id": "s00502", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:57.036000Z", "duration_ms": 800.0, "parent_id": "s00501", "error": true}
+{"trace_id": "t0058", "span_id": "s00503", "service": "nightly-reconciler", "operation": "reconcile_open_orders", "start": "2026-01-15T09:00:58Z", "duration_ms": 40.0}
+{"trace_id": "t0058", "span_id": "s00504", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:58.001000Z", "duration_ms": 38.0, "parent_id": "s00503"}
+{"trace_id": "t0058", "span_id": "s00505", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:58.001200Z", "duration_ms": 3.0, "parent_id": "s00504"}
+{"trace_id": "t0058", "span_id": "s00506", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:58.001500Z", "duration_ms": 4.0, "parent_id": "s00505"}
+{"trace_id": "t0058", "span_id": "s00507", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:58.005000Z", "duration_ms": 11.0, "parent_id": "s00504"}
+{"trace_id": "t0058", "span_id": "s00508", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:58.020000Z", "duration_ms": 5.0, "parent_id": "s00504"}
+{"trace_id": "t0058", "span_id": "s00509", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:58.035000Z", "duration_ms": 35.0, "parent_id": "s00504"}
+{"trace_id": "t0058", "span_id": "s00510", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:58.036000Z", "duration_ms": 9.0, "parent_id": "s00509"}
+{"trace_id": "t0059", "span_id": "s00511", "service": "web", "operation": "POST /checkout", "start": "2026-01-15T09:00:59Z", "duration_ms": 40.0}
+{"trace_id": "t0059", "span_id": "s00512", "service": "api-gateway", "operation": "route /checkout", "start": "2026-01-15T09:00:59.000500Z", "duration_ms": 39.0, "parent_id": "s00511"}
+{"trace_id": "t0059", "span_id": "s00513", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:00:59.001000Z", "duration_ms": 38.0, "parent_id": "s00512"}
+{"trace_id": "t0059", "span_id": "s00514", "service": "checkout", "operation": "validate_cart", "start": "2026-01-15T09:00:59.001200Z", "duration_ms": 3.0, "parent_id": "s00513"}
+{"trace_id": "t0059", "span_id": "s00515", "service": "cart", "operation": "GetCart", "start": "2026-01-15T09:00:59.001500Z", "duration_ms": 2.0, "parent_id": "s00514"}
+{"trace_id": "t0059", "span_id": "s00516", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:00:59.005000Z", "duration_ms": 9.0, "parent_id": "s00513"}
+{"trace_id": "t0059", "span_id": "s00517", "service": "inventory", "operation": "Reserve", "start": "2026-01-15T09:00:59.020000Z", "duration_ms": 5.0, "parent_id": "s00513"}
+{"trace_id": "t0059", "span_id": "s00518", "service": "payments", "operation": "Charge", "start": "2026-01-15T09:00:59.035000Z", "duration_ms": 24.0, "parent_id": "s00513"}
+{"trace_id": "t0059", "span_id": "s00519", "service": "fraud-check", "operation": "Score", "start": "2026-01-15T09:00:59.036000Z", "duration_ms": 11.0, "parent_id": "s00518"}
+{"trace_id": "orphan0", "span_id": "s00520", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:01:40Z", "duration_ms": 50.0, "parent_id": "missing-parent"}
+{"trace_id": "orphan0", "span_id": "s00521", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:01:40.003000Z", "duration_ms": 9.0, "parent_id": "s00520"}
+{"trace_id": "orphan1", "span_id": "s00522", "service": "checkout", "operation": "PlaceOrder", "start": "2026-01-15T09:01:41Z", "duration_ms": 50.0, "parent_id": "missing-parent"}
+{"trace_id": "orphan1", "span_id": "s00523", "service": "pricing", "operation": "Quote", "start": "2026-01-15T09:01:41.003000Z", "duration_ms": 9.0, "parent_id": "s00522"}
