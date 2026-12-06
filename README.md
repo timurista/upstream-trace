@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/banner.png" alt="upstream-trace: who called this service, by which paths, and where did the failures start?" width="100%"></p>
+
 # upstream-trace
 
 A command-line tool that answers two questions from span logs or trace exports:
@@ -6,6 +8,8 @@ A command-line tool that answers two questions from span logs or trace exports:
 - When those requests failed, where did the failure start?
 
 It reads newline-delimited JSON span logs, Jaeger JSON exports, and Zipkin v2 JSON. It has no dependencies beyond the Go standard library.
+
+<p align="center"><img src="docs/images/call-graph.png" alt="Upstream callers and downstream dependencies of checkout, with edge width proportional to request count and erroring edges in red" width="100%"></p>
 
 ## Why this repository exists
 
@@ -24,6 +28,8 @@ To build from a clone instead, run `make build`. The binary lands in `bin/`.
 ## Quick start
 
 The `examples/` folder holds a synthetic checkout system: `web` and `mobile-api` call `api-gateway`, which calls `checkout`, and a nightly job calls `checkout` directly. Some payments time out in `fraud-check`, and some orders fail on out-of-stock errors in `inventory`.
+
+<p align="center"><img src="docs/images/terminal-paths.png" alt="Terminal output of upstream-trace paths and blame for checkout" width="85%"></p>
 
 See every path that leads into `checkout`:
 
@@ -65,7 +71,11 @@ COUNT  SHARE  ORIGIN             EXAMPLE TRACE
 6      46%    fraud-check Score  t0017
 ```
 
-Open one of the example traces:
+Open one of the example traces. Drawn as a timeline, trace t0017 shows `fraud-check Score` taking 800 ms of the 847 ms request and failing first; every error above it is that failure moving upstream:
+
+<p align="center"><img src="docs/images/trace-waterfall.png" alt="Span timeline of trace t0017 with fraud-check Score marked as the failure origin" width="100%"></p>
+
+The same trace as a text tree:
 
 ```
 $ upstream-trace tree --trace t0017 examples/checkout-spans.ndjson
@@ -146,6 +156,10 @@ Use a JSON array of Zipkin v2 spans. The tool reads the service from `localEndpo
 ## What "upstream" means here
 
 This tool follows the request: a service's upstream is whatever called it, all the way back to the request's entry point, and its downstream is whatever it calls. Envoy and some other proxies use the words the other way around, calling the services that a proxy sends traffic to its "upstreams."
+
+## Regenerating the images
+
+The images in `docs/images/` come from real output of the tool on `examples/checkout-spans.ndjson`. To rebuild them after changing the tool or the example data, run `make build && node docs/images/make-images.mjs`. This needs Node 18 or later and Google Chrome. The logo was generated once with an image model and is not rebuilt by the script.
 
 ## How it works
 
